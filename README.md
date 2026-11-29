@@ -5,10 +5,10 @@
 <p><strong>Instant temp mail. No registration. No spam. Just a clean inbox.</strong></p>
 
 
-[![Website](https://img.shields.io/badge/Website-tempgbox.net-blue?style=flat-square&logo=google-chrome)](https://tempgbox.net)
-[![Tools](https://img.shields.io/badge/Free%20Tools-30%2B-green?style=flat-square)](https://tempgbox.net/tools)
-[![Blog](https://img.shields.io/badge/Privacy%20Blog-Read%20Now-orange?style=flat-square)](https://tempgbox.net/blog)
-[![License](https://img.shields.io/badge/License-Free%20to%20Use-lightgrey?style=flat-square)](https://tempgbox.net/terms)
+<a href="https://tempgbox.net"><img src="https://img.shields.io/badge/Website-tempgbox.net-blue?style=flat-square&logo=google-chrome" alt="Website"></a>
+<a href="https://tempgbox.net/tools"><img src="https://img.shields.io/badge/Free%20Tools-30%2B-green?style=flat-square" alt="Tools"></a>
+<a href="https://tempgbox.net/blog"><img src="https://img.shields.io/badge/Privacy%20Blog-Read%20Now-orange?style=flat-square" alt="Blog"></a>
+<a href="https://tempgbox.net/terms"><img src="https://img.shields.io/badge/License-Free%20to%20Use-lightgrey?style=flat-square" alt="License"></a>
 
 </div>
 
