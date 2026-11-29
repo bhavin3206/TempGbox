@@ -50,6 +50,7 @@ Getting a throwaway email for a specific service? We've got you covered:
 TempGBox is more than temp mail — it's a full toolkit for developers and privacy-conscious users.
 
 ### 🔐 Password Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | Password Generator | Strong random passwords, custom length + symbols | [Use Tool →](https://tempgbox.net/tools/password-generator) |
@@ -58,6 +59,7 @@ TempGBox is more than temp mail — it's a full toolkit for developers and priva
 | Bulk Password Generator | Generate hundreds of passwords at once | [Read Guide →](https://tempgbox.net/blog/bulk-password-generator-online) |
 
 ### 📧 Email Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | Disposable Email Checker | Detect if an email is a throwaway address | [Use Tool →](https://tempgbox.net/tools/disposable-email-checker) |
@@ -67,6 +69,7 @@ TempGBox is more than temp mail — it's a full toolkit for developers and priva
 | Email Subject Scorer | Predict email open rates by subject line | [Use Tool →](https://tempgbox.net/tools/email-subject-scorer) |
 
 ### 📱 QR Code Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | QR Code Generator | Generate QR for URLs, Wi-Fi, contact, maps | [Use Tool →](https://tempgbox.net/tools/qr-generator) |
@@ -76,6 +79,7 @@ TempGBox is more than temp mail — it's a full toolkit for developers and priva
 | QR for Wi-Fi Password | Let guests join Wi-Fi by scanning | [Read Guide →](https://tempgbox.net/blog/qr-code-generator-for-wi-fi-password) |
 
 ### 👤 Identity & Testing Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | Fake Identity Generator | Realistic fake profiles for testing/dev | [Use Tool →](https://tempgbox.net/tools/fake-identity-generator) |
@@ -85,6 +89,7 @@ TempGBox is more than temp mail — it's a full toolkit for developers and priva
 | Random Number Generator | Custom range random numbers | [Use Tool →](https://tempgbox.net/tools/random-number-generator) |
 
 ### 👨‍💻 Developer Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | JWT Decoder | Inspect JWT payloads in browser — no login | [Use Tool →](https://tempgbox.net/tools/jwt-decoder) |
@@ -101,6 +106,7 @@ TempGBox is more than temp mail — it's a full toolkit for developers and priva
 | Slug Generator | Convert titles to SEO-friendly URL slugs | [Use Tool →](https://tempgbox.net/tools/slug-generator) |
 
 ### ✍️ Text Tools
+
 | Tool | Description | Link |
 |------|-------------|------|
 | Text Transformer | UPPER, lower, Title, camelCase and more | [Use Tool →](https://tempgbox.net/tools/text-transformer) |
