@@ -268,8 +268,8 @@ Check [tempgbox.net/faq](https://tempgbox.net/faq) or [contact us](https://tempg
 
 <div align="center">
 
-**[⭐ Star this repo](https://github.com)** if TempGBox saved you from spam today.
+<p><strong><a href="https://github.com">⭐ Star this repo</a></strong> if TempGBox saved you from spam today.</p>
 
-Made with ❤️ by the TempGBox team — [tempgbox.net](https://tempgbox.net)
+<p>Made with ❤️ by the TempGBox team — <a href="https://tempgbox.net">tempgbox.net</a></p>
 
 </div>
